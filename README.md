@@ -1,2 +1,2 @@
 # Proof
-sample
+Consensus verification method
